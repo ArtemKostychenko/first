@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "layerzero-checker": "file:airdrop-checker/wallet-checker/layerzero-checker-main"
+  }
+}
